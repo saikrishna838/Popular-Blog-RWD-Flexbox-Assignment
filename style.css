@@ -1,0 +1,361 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+.blog {
+    font-family: "Roboto";
+    color: #12022f;
+    font-size: 15px;
+    margin-left: 30px;
+}
+
+.para {
+    font-family: "Roboto";
+    color: #12022f;
+    font-size: 18px;
+    margin-left: 30px;
+    font-weight: 600;
+}
+
+.bg-container {
+    background-color: #95b2ff;
+    height: 100vh;
+    width: 40vw;
+    padding: 25px;
+}
+
+.container {
+    background-color: white;
+    border-radius: 20px;
+    align-items: center;
+    height: 90vh;
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+
+}
+
+.sub-container {
+    height: 18vh;
+    width: 25vw;
+    margin: 16px;
+    padding-top: 10px;
+    margin-top: 50px;
+
+}
+
+.mini-container {
+    background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-marketing-strategies-lg-bg.png");
+    background-size: cover;
+    border-radius: 20px;
+    height: 100%;
+
+}
+
+.heading {
+    color: white;
+    font-family: "Roboto";
+    font-size: 16px;
+    padding-left: 12px;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+
+.button {
+    color: white;
+    background-color: transparent;
+    font-size: 10px;
+    height: 22px;
+    border: solid white 2px;
+    width: 70px;
+    align-content: center;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.mini-container1 {
+    background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-coffee-bg.png");
+    background-size: cover;
+    border-radius: 20px;
+    height: 100%;
+}
+
+.mini-container2 {
+    background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-fruits-bg.png");
+    background-size: cover;
+    border-radius: 20px;
+    height: 100%;
+}
+
+.mini-container3 {
+    background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-nature-bg.png");
+    background-size: cover;
+    border-radius: 20px;
+    height: 100%;
+}
+
+.mini-container4 {
+    background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-interior-bg.png");
+    background-size: cover;
+    border-radius: 20px;
+    height: 100%;
+}
+
+.mini-container5 {
+    background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-laptop-lg-bg.png");
+    background-size: cover;
+    border-radius: 20px;
+    height: 100%;
+}
+
+@media (min-width: 768px),
+(max-width: 1999px) {
+    .blog {
+        font-family: "Roboto";
+        color: #12022f;
+        font-size: 15px;
+        margin-left: 30px;
+    }
+
+    .para {
+        font-family: "Roboto";
+        color: #12022f;
+        font-size: 18px;
+        margin-left: 30px;
+        font-weight: 600;
+    }
+
+    .bg-container {
+        background-color: #95b2ff;
+        height: 100vh;
+        width: 100vw;
+        padding: 25px;
+    }
+
+    .container {
+        background-color: white;
+        border-radius: 20px;
+        align-items: center;
+        height: 90vh;
+        width: 90vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+
+
+
+    }
+
+    .sub-container {
+        height: 18vh;
+        width: 80vw;
+        margin: 16px;
+        padding-top: 10px;
+        margin-top: 50px;
+
+
+    }
+
+    .mini-container {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-marketing-strategies-sm-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+
+    }
+
+    .heading {
+        color: white;
+        font-family: "Roboto";
+        font-size: 16px;
+        padding-left: 12px;
+        padding-top: 20px;
+        margin-top: 10px;
+    }
+
+    .button {
+        color: white;
+        background-color: transparent;
+        font-size: 10px;
+        height: 22px;
+        border: solid white 2px;
+        width: 70px;
+        align-content: center;
+        margin-left: 10px;
+        margin-top: 10px;
+    }
+
+    .mini-container1 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-coffee-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 35vw;
+    }
+
+    .mini-container2 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-fruits-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 35vw;
+    }
+
+
+
+
+
+    .mini-container5 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-laptop-sm-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+    }
+
+    .mini-container3 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-nature-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 35vw;
+    }
+
+    .mini-container4 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-interior-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 35vw;
+    }
+
+}
+
+
+@media (min-width: 1200px) {
+    .blog {
+        font-family: "Roboto";
+        color: #12022f;
+        font-size: 15px;
+        margin-left: 30px;
+    }
+
+    .para {
+        font-family: "Roboto";
+        color: #12022f;
+        font-size: 18px;
+        margin-left: 30px;
+        font-weight: 600;
+    }
+
+    .bg-container {
+        background-color: #95b2ff;
+        height: 100vh;
+        width: 100vw;
+        padding: 25px;
+    }
+
+    .container {
+        background-color: white;
+        border-radius: 20px;
+        align-items: center;
+        height: 90vh;
+        width: 90vw;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .sub-container {
+        height: 18vh;
+        width: 80vw;
+        margin: 16px;
+        padding-top: 10px;
+        margin-top: 50px;
+
+
+    }
+
+    .mini-container {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-marketing-strategies-sm-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 40vw;
+
+    }
+
+    .heading {
+        color: white;
+        font-family: "Roboto";
+        font-size: 16px;
+        padding-left: 12px;
+        padding-top: 20px;
+        margin-top: 10px;
+    }
+
+    .button {
+        color: white;
+        background-color: transparent;
+        font-size: 10px;
+        height: 22px;
+        border: solid white 2px;
+        width: 70px;
+        align-content: center;
+        margin-left: 10px;
+        margin-top: 10px;
+    }
+
+    .mini-container1 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-coffee-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 25vw;
+    }
+
+    .mini-container2 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-fruits-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 25vw;
+    }
+
+
+
+
+
+    .mini-container5 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-laptop-sm-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 40vw;
+    }
+
+    .mini-container3 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-nature-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 25vw;
+    }
+
+    .mini-container4 {
+        background-image: url("https://assets.ccbp.in/frontend/intermediate-rwd/popular-blog-interior-bg.png");
+        background-size: cover;
+        border-radius: 20px;
+        height: 100%;
+        width: 25vw;
+    }
+
+}
